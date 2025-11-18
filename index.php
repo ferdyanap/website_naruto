@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Website Naruto</title>
+    <title>Website Hinata </title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
   </head>
   <body>
@@ -31,7 +31,7 @@
     </nav>
 
     <div class="container mt-3">
-        <h1>SELAMAT DATANG DI WEBSITE UNP 3A</h1>
+        <h1>hai aku vaya</h1>
 
         <?php
         $apiURL = "https://narutodb.xyz/api/character";
